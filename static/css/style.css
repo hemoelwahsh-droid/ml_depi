@@ -1,0 +1,609 @@
+/* ==========================
+   Google Font
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   Reset
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ==========================
+   Body
+========================== */
+
+body{
+
+    background:#f4f7fc;
+
+    color:#1f2937;
+
+    min-height:100vh;
+
+    padding:50px;
+
+}
+
+/* ==========================
+   Header
+========================== */
+
+header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+header h1{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#0f172a;
+
+    margin-bottom:15px;
+
+}
+
+header p{
+
+    font-size:18px;
+
+    color:#64748b;
+
+}
+
+/* ==========================
+   Cards Container
+========================== */
+
+.cards{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:35px;
+
+}
+
+/* ==========================
+   Card
+========================== */
+
+.card{
+
+    background:white;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+/* ==========================
+   Top Area
+========================== */
+
+.icon{
+
+    height:110px;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    padding:20px;
+
+}
+
+/* ==========================
+   Card Body
+========================== */
+
+.card h2{
+
+    font-size:28px;
+
+    margin:25px 25px 15px;
+
+    color:#1e293b;
+
+}
+
+.card p{
+
+    margin:0 25px;
+
+    color:#64748b;
+
+    line-height:1.7;
+
+    min-height:70px;
+
+    font-size:16px;
+
+}
+
+.card button{
+
+    margin:25px;
+
+    border:none;
+
+    background:none;
+
+    color:#2563eb;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.card button:hover{
+
+    letter-spacing:1px;
+
+}
+
+
+/* ==========================
+   Icon Box
+========================== */
+
+.icon i{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:14px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:23px;
+
+}
+
+/* ==========================
+   Kidney
+========================== */
+
+.kidney{
+
+    background:#edf4ff;
+
+}
+
+.kidney i{
+
+    background:#3b82f6;
+
+}
+
+/* ==========================
+   Liver
+========================== */
+
+.liver{
+
+    background:#f9f2e9;
+
+}
+
+.liver i{
+
+    background:#d97706;
+
+}
+
+/* ==========================
+   Lung
+========================== */
+
+.lung{
+
+    background:#f4ecff;
+
+}
+
+.lung i{
+
+    background:#9333ea;
+
+}
+
+/* ==========================
+   Alzheimer
+========================== */
+
+.alzheimer{
+
+    background:#eef2ff;
+
+}
+
+.alzheimer i{
+
+    background:#4f46e5;
+
+}
+
+/* ==========================
+   Epileptic
+========================== */
+
+.epileptic{
+
+    background:#f8f6ea;
+
+}
+
+.epileptic i{
+
+    background:#f59e0b;
+
+}
+
+/* ==========================
+   Smooth Animation
+========================== */
+
+.card:hover .icon i{
+
+    transform:scale(1.12) rotate(-8deg);
+
+}
+
+.icon i{
+
+    transition:.4s;
+
+}
+
+/* ==========================
+   Button
+========================== */
+
+.card button{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.card button::after{
+
+    content:"➜";
+
+    transition:.3s;
+
+}
+
+.card:hover button::after{
+
+    transform:translateX(8px);
+
+}
+
+/* ==========================
+   Card Hover
+========================== */
+
+.card:hover h2{
+
+    color:#2563eb;
+
+    transition:.3s;
+
+}
+
+.card:hover p{
+
+    color:#475569;
+
+}
+
+/* ==========================
+   Selection
+========================== */
+
+::selection{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:900px){
+
+    body{
+
+        padding:30px;
+
+    }
+
+    header h1{
+
+        font-size:34px;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    body{
+
+        padding:20px;
+
+    }
+
+    header{
+
+        margin-bottom:40px;
+
+    }
+
+    header h1{
+
+        font-size:28px;
+
+    }
+
+    header p{
+
+        font-size:15px;
+
+    }
+
+    .card h2{
+
+        font-size:22px;
+
+    }
+
+}
+
+/* ==========================
+   Scrollbar
+========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#edf2f7;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#3b82f6;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#2563eb;
+
+}
+
+/* ==========================
+   Diagnosis Section
+========================== */
+
+#diagnosis-section{
+
+    margin-top:70px;
+
+}
+
+#form-container{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    min-height:350px;
+
+}
+
+#form-container h2{
+
+    margin-bottom:15px;
+
+    color:#1f2937;
+
+}
+
+#form-container p{
+
+    color:#64748b;
+
+}
+
+
+.form-description{
+
+    margin:15px 0 30px;
+
+    color:#64748b;
+
+}
+
+#dynamic-form{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:20px;
+
+}
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.input-group label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+.input-group input,
+.input-group select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #dbe2ea;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    background:white;
+
+    box-sizing:border-box;
+
+}
+
+.input-group input:focus,
+.input-group select:focus{
+
+    outline:none;
+
+    border-color:#3b82f6;
+
+}
+
+.input-group select{
+
+    cursor:pointer;
+
+}
+
+#predict-btn{
+
+    margin-top:20px;
+
+    padding:15px;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+#predict-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+.result-card{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    background:#eef6ff;
+
+    border-left:6px solid #2563eb;
+
+    border-radius:12px;
+
+}
+
+.result-card h3{
+
+    margin-bottom:10px;
+
+    color:#2563eb;
+
+}
+
+.result-card p{
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
